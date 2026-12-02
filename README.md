@@ -30,4 +30,4 @@ public/          logotipos y fuente Inter
 
 ## Despliegue
 
-Firebase Hosting; ver [ADR-0009](docs/adr/0009-despliegue-firebase-hosting.md). No hay secretos en este repositorio ([ADR-0010](docs/adr/0010-hallazgos-de-seguridad-en-el-codigo-original.md)).
+Publicado en **https://tabica-demo.web.app** (Firebase Hosting, proyecto `sandbox-a806a`, sitio `tabica-demo`). Para redesplegar: `npm run build && firebase deploy --only hosting:tabica`. Detalle en [ADR-0009](docs/adr/0009-despliegue-firebase-hosting.md). No hay secretos en este repositorio ([ADR-0010](docs/adr/0010-hallazgos-de-seguridad-en-el-codigo-original.md)).

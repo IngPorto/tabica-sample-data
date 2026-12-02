@@ -10,7 +10,7 @@
 | [0006](0006-fidelidad-visual-reutilizando-main-css.md) | Fidelidad visual: reutilizar `main.css` y assets | Reemplazada por 0011 |
 | [0007](0007-datos-ficticios-e-imagenes-propias.md) | Datos ficticios e imágenes propias | Aceptada |
 | [0008](0008-alcance-y-simulaciones.md) | Alcance y qué se simula | Aceptada |
-| [0009](0009-despliegue-firebase-hosting.md) | Despliegue en Firebase Hosting | Aceptada (pendiente de lanzar) |
+| [0009](0009-despliegue-firebase-hosting.md) | Despliegue en Firebase Hosting (multi-sitio) | Aceptada, desplegado |
 | [0010](0010-hallazgos-de-seguridad-en-el-codigo-original.md) | Hallazgos de seguridad y regla de cero secretos | Aceptada, requiere acción |
 | [0011](0011-rediseno-responsive-y-ux.md) | Rediseño responsive y de UX | Aceptada |
 | [0012](0012-editor-de-tienda-y-catalogo.md) | Editor de tienda y catálogo del aliado | Aceptada |
